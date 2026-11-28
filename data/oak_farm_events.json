@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-27T14:27:47.371101-08:00",
+  "updatedAt": "2026-11-28T13:29:06.082235-08:00",
   "events": [
     {
       "id": "70ce2c6def4d4196e4",
@@ -114,18 +114,60 @@
       "url": "https://www.oakfarmvineyards.com/events-calendar/christmas-holiday-stroll-adult-nights-dec18/"
     },
     {
-      "id": "d86aed855b9cab7322",
-      "title": "Lodi Wine & Chocolate Weekend",
+      "id": "f15c223b7d03dc466f",
+      "title": "Thursday Night Music and Food / RIVVRS",
       "venue": "Oak Farm Vineyards",
       "region": "lodi",
-      "category": "other",
-      "date": "2027-02-06",
-      "endDate": "2027-02-07",
+      "category": "music",
+      "date": "2027-01-07",
+      "endDate": "2027-01-07",
       "start": "",
       "end": "",
       "location": "Lodi, CA",
-      "description": "Lodi Wine & Chocolate turns 30! Celebrate with us at Oak Farm Vineyards during two days of winery tours across Lodi wine country, Saturday, February 6 and Sunday, February 7, 2027, from 11 AM to 4 PM both days.  Your ticket includes a 15 oz stemless wine glass, wine tastings and chocolate treats at participating wineries on your ticketed day or days.  Weekend Pass (Saturday and Sunday): $75 per personSunday Only: $55 per person  Tickets are sold only at lodiwineandchocolate.com and are not available at the door. Ticket sales close at midnight on Thursday, February 4. Must be 21 or older with valid ID.",
-      "url": "https://www.oakfarmvineyards.com/events-calendar/lodi-wine-chocolate-weekend/"
+      "description": "Music by RIVVRS  Thursday, January 7 | 5:00 to 8:00 PM | No cover  Seating is first come, first served.  RIVVRS is a Northern California singer-songwriter whose warm blend of indie folk, Americana and pop has topped 100 million streams and been featured on shows like Suits and Shameless. He has opened for Jewel, Nathaniel Rateliff and Snow Patrol and played the main stage at BottleRock Napa Valley, so expect feel-good, sing-along songs in our courtyard.  Thursday nights feature a special entrée and all the options from our shareables menu.",
+      "url": "https://www.oakfarmvineyards.com/events-calendar/thursday-night-music-and-food-rivvrs/"
+    },
+    {
+      "id": "0484e7cc1019c0ee92",
+      "title": "Thursday Night Music and Food / The Marquis",
+      "venue": "Oak Farm Vineyards",
+      "region": "lodi",
+      "category": "music",
+      "date": "2027-01-14",
+      "endDate": "2027-01-14",
+      "start": "",
+      "end": "",
+      "location": "Lodi, CA",
+      "description": "Music by The Marquis  Thursday, January 14 | 5:00 to 8:00 PM | No cover  Seating is first come, first served.  Live music from The Marquis.  Thursday nights feature a special entrée and all the options from our shareables menu.",
+      "url": "https://www.oakfarmvineyards.com/events-calendar/thursday-night-music-and-food-the-marquis/"
+    },
+    {
+      "id": "7f72fd588c9a40e235",
+      "title": "Thursday Night Music and Food / She Calls Him Wilson",
+      "venue": "Oak Farm Vineyards",
+      "region": "lodi",
+      "category": "music",
+      "date": "2027-01-21",
+      "endDate": "2027-01-21",
+      "start": "",
+      "end": "",
+      "location": "Lodi, CA",
+      "description": "Music by She Calls Him Wilson  Thursday, January 21 | 5:00 to 8:00 PM | No cover  Seating is first come, first served.  Live music from She Calls Him Wilson.  Thursday nights feature a special entrée and all the options from our shareables menu.",
+      "url": "https://www.oakfarmvineyards.com/events-calendar/thursday-night-music-and-food-she-calls-him-wilson/"
+    },
+    {
+      "id": "9c1abe3b767d14c3e8",
+      "title": "Thursday Night Music and Food / B&C Music",
+      "venue": "Oak Farm Vineyards",
+      "region": "lodi",
+      "category": "music",
+      "date": "2027-01-28",
+      "endDate": "2027-01-28",
+      "start": "",
+      "end": "",
+      "location": "Lodi, CA",
+      "description": "Music by B&C Music  Thursday, January 28 | 5:00 to 8:00 PM | No cover  Seating is first come, first served.  Live music from B&C Music.  Thursday nights feature a special entrée and all the options from our shareables menu.",
+      "url": "https://www.oakfarmvineyards.com/events-calendar/thursday-night-music-and-food-bc-music/"
     }
   ],
   "sources": [
