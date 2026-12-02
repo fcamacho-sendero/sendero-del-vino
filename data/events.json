@@ -1,20 +1,6 @@
 {
-  "updatedAt": "2026-12-01T04:23:33.681764+00:00",
+  "updatedAt": "2026-12-02T12:11:36.702555+00:00",
   "events": [
-    {
-      "id": "2d7a718dba4d47c533",
-      "title": "Tapas Tuesday at Krissie Vineyards",
-      "venue": "Krissie Vineyards",
-      "region": "amador",
-      "category": "other",
-      "date": "2026-12-01",
-      "endDate": "2026-12-01",
-      "start": "15:00",
-      "end": "19:00",
-      "location": "Plymouth",
-      "description": "Sip. Snack. Repeat. Join us every Tuesday from 3 to 7 PM for wines by the glass or bottle, paired with delicious small bites. Grab a friend, pull up a seat and make Tuesday the best day of the week.",
-      "url": "https://amadorwine.com/event/tapas-tuesday-at-krissie-vineyards-4/"
-    },
     {
       "id": "204a1b3356099509d7",
       "title": "Holiday Wreath Making at Fraser Family Vineyards",
@@ -58,6 +44,20 @@
       "url": "https://amadorwine.com/event/tapas-tuesday-at-krissie-vineyards-5/"
     },
     {
+      "id": "cb15463cafe2aa1459",
+      "title": "Di Arie Holiday Celebration Dinner at Taste Restaurant",
+      "venue": "Di Arie Vineyard &#038; Winery",
+      "region": "amador",
+      "category": "food",
+      "date": "2026-12-09",
+      "endDate": "2026-12-09",
+      "start": "17:00",
+      "end": "20:00",
+      "location": "Plymouth, CA",
+      "description": "Di Arie Holiday Celebration Dinner at Taste Restaurant A Special Evening with Chaim &amp; Elisheva Gur-Arieh Celebrate the magic of the holiday season with Di Arie Winery and Taste Restaurant. Join founders Chaim &amp; Elisheva Gur-Arieh for an elegant evening featuring an exquisite five-course dinner, thoughtfully paired with e",
+      "url": "https://amadorwine.com/event/di-arie-holiday-celebration-dinner-at-taste-restaurant/"
+    },
+    {
       "id": "659540bc91f7c889ef",
       "title": "Pizza Festa with The ACUSD Highschool Band",
       "venue": "Domenico Winery &#038; Vineyard",
@@ -84,6 +84,34 @@
       "location": "Plymouth, CA",
       "description": "Ready to sleigh your holiday shopping? The Christmas Market at Vino Noceto is back and bringing all the joyful revelry, with an extra reason to celebrate this year — it&#8217;s also our Frivolo Release Party! Come help us welcome the newest vintage of our beloved Frivolo while browsing one-of-a-kind gifts, shopping local makers,",
       "url": "https://amadorwine.com/event/vino-noceto-holiday-market/"
+    },
+    {
+      "id": "29c6d77a9f4e9d76a2",
+      "title": "Drytown Cellars Annual Holiday Open House",
+      "venue": "Drytown Cellars",
+      "region": "amador",
+      "category": "music",
+      "date": "2026-12-12",
+      "endDate": "2026-12-13",
+      "start": "11:00",
+      "end": "17:00",
+      "location": "Drytown, CA",
+      "description": "Celebrate the most wonderful time of the year with us at Drytown Cellars! Join us on December 12 &amp; 13, 2026, from 11 AM to 5 PM for our Annual Holiday Open House, a festive weekend filled with great wine, live music, delicious food, and plenty of holiday cheer! Whether you&#8217;re looking for the perfect wine to pair with y",
+      "url": "https://amadorwine.com/event/drytown-cellars-annual-holiday-open-house/"
+    },
+    {
+      "id": "186d1b99f4b9544fd3",
+      "title": "Di Arie Winery – Annual Holiday Party",
+      "venue": "Di Arie Vineyard &#038; Winery",
+      "region": "amador",
+      "category": "other",
+      "date": "2026-12-12",
+      "endDate": "2026-12-12",
+      "start": "11:00",
+      "end": "15:00",
+      "location": "Plymouth, CA",
+      "description": "Di Arie Winery – Annual Holiday Party Saturday, December 12, 2026 | 11:00 AM – 3:00 PM Join the Di Arie family for our annual Holiday Party! Celebrate the magic of the season with exceptional wines, artfully crafted small bites, festive cheer, and wonderful company. Chaim &amp; Elisheva will be there to share in the festivities ",
+      "url": "https://amadorwine.com/event/di-arie-winery-annual-holiday-party/"
     },
     {
       "id": "bed6a3fad4fc7239df",
@@ -224,6 +252,62 @@
       "location": "Plymouth",
       "description": "Sip. Snack. Repeat. Join us every Tuesday from 3 to 7 PM for wines by the glass or bottle, paired with delicious small bites. Grab a friend, pull up a seat and make Tuesday the best day of the week.",
       "url": "https://amadorwine.com/event/tapas-tuesday-at-krissie-vineyards-8/"
+    },
+    {
+      "id": "836c58aa88144e85b9",
+      "title": "Tapas Tuesday at Krissie Vineyards",
+      "venue": "Krissie Vineyards",
+      "region": "amador",
+      "category": "other",
+      "date": "2027-01-19",
+      "endDate": "2027-01-19",
+      "start": "15:00",
+      "end": "19:00",
+      "location": "Plymouth",
+      "description": "Sip. Snack. Repeat. Join us every Tuesday from 3 to 7 PM for wines by the glass or bottle, paired with delicious small bites. Grab a friend, pull up a seat and make Tuesday the best day of the week.",
+      "url": "https://amadorwine.com/event/tapas-tuesday-at-krissie-vineyards-9/"
+    },
+    {
+      "id": "3d7b950d533281b26f",
+      "title": "Tapas Tuesday at Krissie Vineyards",
+      "venue": "Krissie Vineyards",
+      "region": "amador",
+      "category": "other",
+      "date": "2027-01-26",
+      "endDate": "2027-01-26",
+      "start": "15:00",
+      "end": "19:00",
+      "location": "Plymouth",
+      "description": "Sip. Snack. Repeat. Join us every Tuesday from 3 to 7 PM for wines by the glass or bottle, paired with delicious small bites. Grab a friend, pull up a seat and make Tuesday the best day of the week.",
+      "url": "https://amadorwine.com/event/tapas-tuesday-at-krissie-vineyards-10/"
+    },
+    {
+      "id": "8ab2d7ef1792a5e8ee",
+      "title": "Tapas Tuesday at Krissie Vineyards",
+      "venue": "Krissie Vineyards",
+      "region": "amador",
+      "category": "other",
+      "date": "2027-02-02",
+      "endDate": "2027-02-02",
+      "start": "15:00",
+      "end": "19:00",
+      "location": "Plymouth",
+      "description": "Sip. Snack. Repeat.&nbsp; Join us every Tuesday from 3 to 7 PM for wines by the glass or bottle, paired with delicious small bites.&nbsp; Grab a friend, pull up a seat and make Tuesday, the best day of the week.",
+      "url": "https://amadorwine.com/event/tapas-tuesday-at-krissie-vineyards-11/"
+    },
+    {
+      "id": "9e8ae72aa4609e1eb5",
+      "title": "Tapas Tuesday at Krissie Vineyards",
+      "venue": "Krissie Vineyards",
+      "region": "amador",
+      "category": "other",
+      "date": "2027-02-09",
+      "endDate": "2027-02-09",
+      "start": "15:00",
+      "end": "19:00",
+      "location": "Plymouth",
+      "description": "Sip. Snack. Repeat.&nbsp; Join us every Tuesday from 3 to 7 PM for wines by the glass or bottle, paired with delicious small bites.&nbsp; Grab a friend, pull up a seat and make Tuesday, the best day of the week.",
+      "url": "https://amadorwine.com/event/tapas-tuesday-at-krissie-vineyards-12/"
     },
     {
       "id": "4e0d9f7c54f69c2371",
