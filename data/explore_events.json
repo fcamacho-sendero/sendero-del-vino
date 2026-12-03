@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T04:11:46.346501-08:00",
+  "updatedAt": "2026-12-03T08:13:58.172556-08:00",
   "events": [
     {
       "id": "e78727ef3f1da95b21",
@@ -14,6 +14,20 @@
       "location": "Elk Grove, CA",
       "description": "We're taking Friday Night Live Music inside the cellar with the music a little closer, mulled wine warming on the bar, and the historic barn as our backdrop,",
       "url": "https://www.exploreelkgrove.com/events/friday-night-with-bluesoul-acoustics-at-christopher-cellars/"
+    },
+    {
+      "id": "2023288492cf6cf29f",
+      "title": "Santa at South Slope Wines",
+      "venue": "South Slope Wines & Bistro",
+      "region": "elk-grove",
+      "category": "other",
+      "date": "2026-12-05",
+      "endDate": "2026-12-05",
+      "start": "14:00",
+      "end": "17:00",
+      "location": "Elk Grove, CA",
+      "description": "Santa is coming to South Slope! Bring the kids (and the grown-ups who need a glass of wine) on Saturday, Dec 5th from 2–5pm!Pictures with SantaChristmas",
+      "url": "https://www.exploreelkgrove.com/events/santa-at-south-slope-wines/"
     }
   ],
   "sources": [
