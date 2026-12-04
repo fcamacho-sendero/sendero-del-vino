@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T16:13:47.846575+00:00",
+  "updatedAt": "2026-12-04T21:46:22.043666+00:00",
   "events": [
     {
       "id": "204a1b3356099509d7",
@@ -70,6 +70,20 @@
       "location": "Ione, CA",
       "description": "Enjoy a special evening concert performed by the Amador County’s Unified School District Highschool band. No ticket necessary | Pizza &amp; Wine for purchase | No need to bring chairs | All ages welcome",
       "url": "https://amadorwine.com/event/pizza-festa-with-the-acusd-highschool-band/"
+    },
+    {
+      "id": "f19d4b61314822c28e",
+      "title": "La Mesa &#8220;Big Brain&#8221; Trivia Night in Sutter Creek",
+      "venue": "La Mesa Sutter Creek",
+      "region": "amador",
+      "category": "food",
+      "date": "2026-12-11",
+      "endDate": "2026-12-11",
+      "start": "17:00",
+      "end": "19:30",
+      "location": "Sutter Creek, CA",
+      "description": "Friday, December 11, 2026 5:00 &#8211; 7:30 p.m. 59 Main Street, Sutter Creek&nbsp; OPEN TO ALL. Our next instalment of the wildly successful Trivia Night! is open to trivia novices and experts alike. Please arrive by 5:00 p.m. so we can assemble teams. Guests are welcome to bring their own food. Laughs and cheering abound! Fun ",
+      "url": "https://amadorwine.com/event/la-mesa-big-brain-trivia-night-in-sutter-creek/"
     },
     {
       "id": "475891310046af1e8f",

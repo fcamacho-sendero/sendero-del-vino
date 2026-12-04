@@ -1,20 +1,6 @@
 {
-  "updatedAt": "2026-12-03T08:13:49.326987-08:00",
+  "updatedAt": "2026-12-04T13:46:22.496530-08:00",
   "events": [
-    {
-      "id": "2113426a0ea6bedfa1",
-      "title": "A Taste From The Library",
-      "venue": "Christopher Cellars",
-      "region": "elk-grove",
-      "category": "other",
-      "date": "2026-12-03",
-      "endDate": "2026-12-03",
-      "start": "16:00",
-      "end": "20:00",
-      "location": "Elk Grove, CA",
-      "description": "Spend the evening with us at Christopher Cellars. We're open from 4–8 PM for wine tasting, wines by the glass and bottle, and a special library wine we're bringing out of the cellar for you to enjoy. Bring a picnic, grab a game, and make yourself at home. It's a great excuse to get together with friends and enjoy a little wine midweek.",
-      "url": "https://www.christophercellars.com/upcoming-events/a-taste-from-the-library"
-    },
     {
       "id": "a8664a143d07aa3d55",
       "title": "Friday Night with BlueSoul Acoustics",
