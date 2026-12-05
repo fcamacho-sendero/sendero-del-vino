@@ -1,20 +1,6 @@
 {
-  "updatedAt": "2026-12-04T13:46:29.677568-08:00",
+  "updatedAt": "2026-12-05T13:41:01.465570-08:00",
   "events": [
-    {
-      "id": "e78727ef3f1da95b21",
-      "title": "Friday Night with Bluesoul Acoustics at Christopher Cellars",
-      "venue": "Christopher Cellars",
-      "region": "elk-grove",
-      "category": "other",
-      "date": "2026-12-04",
-      "endDate": "2026-12-04",
-      "start": "16:00",
-      "end": "20:00",
-      "location": "Elk Grove, CA",
-      "description": "We're taking Friday Night Live Music inside the cellar with the music a little closer, mulled wine warming on the bar, and the historic barn as our backdrop,",
-      "url": "https://www.exploreelkgrove.com/events/friday-night-with-bluesoul-acoustics-at-christopher-cellars/"
-    },
     {
       "id": "2023288492cf6cf29f",
       "title": "Santa at South Slope Wines",
