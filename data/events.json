@@ -1,34 +1,6 @@
 {
-  "updatedAt": "2026-12-05T21:40:53.257406+00:00",
+  "updatedAt": "2026-12-06T21:36:17.415385+00:00",
   "events": [
-    {
-      "id": "204a1b3356099509d7",
-      "title": "Holiday Wreath Making at Fraser Family Vineyards",
-      "venue": "Fraser Family Vineyards",
-      "region": "amador",
-      "category": "other",
-      "date": "2026-12-05",
-      "endDate": "2026-12-06",
-      "start": "11:00",
-      "end": "16:00",
-      "location": "Plymouth, CA",
-      "description": "Join us for some festive creativity and wine! Handmade grapevine wreaths from Fraser Family vines and winter holiday-themed decorations will be provided. Wine and light bites are included as well! Sign up by November 27th at https://fraserfamilyvineyards.com/shop/",
-      "url": "https://amadorwine.com/event/holiday-wreath-making-at-fraser-family-vineyards/"
-    },
-    {
-      "id": "66c4c95121ce17e46d",
-      "title": "Start on Steiner Holiday Open House",
-      "venue": "Amador Wine Country",
-      "region": "amador",
-      "category": "food",
-      "date": "2026-12-05",
-      "endDate": "2026-12-06",
-      "start": "11:00",
-      "end": "17:00",
-      "location": "Amador County, CA",
-      "description": "Celebrate the Season of Giving with the Wineries of Start On Steiner &#8211; Amador County&#8217;s First Wine Trail&nbsp;&#8211;&nbsp;as we celebrate the holidays and the season of giving with an event benefiting the Interfaith Foodbank of Amador County from Saturday, December 5th to Sunday, December 6th.&nbsp;Tickets are just $",
-      "url": "https://amadorwine.com/event/start-on-steiner-holiday-open-house/"
-    },
     {
       "id": "40de5ba3ad7fa16843",
       "title": "Tapas Tuesday at Krissie Vineyards",
