@@ -1,19 +1,47 @@
 {
-  "updatedAt": "2026-12-05T13:41:01.465570-08:00",
+  "updatedAt": "2026-12-07T19:18:46.440691-08:00",
   "events": [
     {
-      "id": "2023288492cf6cf29f",
-      "title": "Santa at South Slope Wines",
+      "id": "5ee225c9b542cf567f",
+      "title": "Holiday Cookie & Recipe Exchange at Christopher Cellars",
+      "venue": "Christopher Cellars",
+      "region": "elk-grove",
+      "category": "other",
+      "date": "2026-12-13",
+      "endDate": "2026-12-13",
+      "start": "13:00",
+      "end": "15:00",
+      "location": "Elk Grove, CA",
+      "description": "Free to Participate | Advance Registration Required for Cookie Exchange ParticipantsSome of the best holiday traditions begin in the kitchen. A grandmother's",
+      "url": "https://www.exploreelkgrove.com/events/holiday-cookie-recipe-exchange-at-christopher-cellars/"
+    },
+    {
+      "id": "5f0719a80003e1ba3d",
+      "title": "Holiday Market Sip & Shop at South Slope Wines",
       "venue": "South Slope Wines & Bistro",
       "region": "elk-grove",
       "category": "other",
-      "date": "2026-12-05",
-      "endDate": "2026-12-05",
-      "start": "14:00",
+      "date": "2026-12-13",
+      "endDate": "2026-12-13",
+      "start": "12:00",
       "end": "17:00",
       "location": "Elk Grove, CA",
-      "description": "Santa is coming to South Slope! Bring the kids (and the grown-ups who need a glass of wine) on Saturday, Dec 5th from 2–5pm!Pictures with SantaChristmas",
-      "url": "https://www.exploreelkgrove.com/events/santa-at-south-slope-wines/"
+      "description": "Sip award-winning local wine, browse a curated artisan market, and enjoy live music at South Slope Wines with family and pups.Holiday Sipping & Shopping is",
+      "url": "https://www.exploreelkgrove.com/events/holiday-market-sip-shop-at-south-slope-wines/"
+    },
+    {
+      "id": "329b49aa053af34e80",
+      "title": "Santa Photos at McConnell Estates Winery",
+      "venue": "McConnell Estates",
+      "region": "elk-grove",
+      "category": "other",
+      "date": "2026-12-13",
+      "endDate": "2026-12-13",
+      "start": "12:00",
+      "end": "15:00",
+      "location": "Elk Grove, CA",
+      "description": "Santa photos for the whole family at McConnell Estates Winery",
+      "url": "https://www.exploreelkgrove.com/events/santa-photos-at-mcconnell-estates-winery/"
     }
   ],
   "sources": [
