@@ -1,20 +1,6 @@
 {
-  "updatedAt": "2026-12-09T00:30:13.697508+00:00",
+  "updatedAt": "2026-12-10T04:51:47.268047+00:00",
   "events": [
-    {
-      "id": "40de5ba3ad7fa16843",
-      "title": "Tapas Tuesday at Krissie Vineyards",
-      "venue": "Krissie Vineyards",
-      "region": "amador",
-      "category": "other",
-      "date": "2026-12-08",
-      "endDate": "2026-12-08",
-      "start": "15:00",
-      "end": "19:00",
-      "location": "Plymouth",
-      "description": "Sip. Snack. Repeat. Join us every Tuesday from 3 to 7 PM for wines by the glass or bottle, paired with delicious small bites. Grab a friend, pull up a seat and make Tuesday the best day of the week.",
-      "url": "https://amadorwine.com/event/tapas-tuesday-at-krissie-vineyards-5/"
-    },
     {
       "id": "cb15463cafe2aa1459",
       "title": "Di Arie Holiday Celebration Dinner at Taste Restaurant",
