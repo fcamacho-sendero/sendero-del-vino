@@ -1,20 +1,6 @@
 {
-  "updatedAt": "2026-12-11T22:54:01.903653-08:00",
+  "updatedAt": "2026-12-12T21:28:25.285489-08:00",
   "events": [
-    {
-      "id": "68d72fcdde2bcc0f58",
-      "title": "Ugly Sweater Contest at South Slope Wines",
-      "venue": "South Slope Wines & Bistro",
-      "region": "elk-grove",
-      "category": "other",
-      "date": "2026-12-11",
-      "endDate": "2026-12-11",
-      "start": "17:00",
-      "end": "19:00",
-      "location": "Elk Grove, CA",
-      "description": "Ugly Sweater Contest at South Slope Wines with Prizes!",
-      "url": "https://www.exploreelkgrove.com/events/ugly-sweater-contest-at-south-slope-wines/"
-    },
     {
       "id": "6ce1a0f97e6263415f",
       "title": "Ever After Wine Two Year Anniversary",
