@@ -1,34 +1,6 @@
 {
-  "updatedAt": "2026-12-14T04:46:39.476738+00:00",
+  "updatedAt": "2026-12-15T11:06:36.385474+00:00",
   "events": [
-    {
-      "id": "bed6a3fad4fc7239df",
-      "title": "Scott Harvey Blend Experience",
-      "venue": "Scott Harvey Wines",
-      "region": "amador",
-      "category": "other",
-      "date": "2026-12-13",
-      "endDate": "2026-12-13",
-      "start": "11:00",
-      "end": "13:00",
-      "location": "Plymouth, CA",
-      "description": "Join us at our&nbsp; Shenandoah Plymouth Tasting Room &nbsp;for&nbsp; The Scott Harvey Blend Experience &nbsp;— a one-of-a-kind, hands-on winemaking adventure where you become the winemaker! Discover the art of blending as you experiment with different wines, taste and fine-tune your own unique creation, and design a personalize",
-      "url": "https://amadorwine.com/event/scott-harvey-blend-experience-5/"
-    },
-    {
-      "id": "a4322a1f1d0270149b",
-      "title": "Scott Harvey Holiday Mart",
-      "venue": "Scott Harvey Wines",
-      "region": "amador",
-      "category": "music",
-      "date": "2026-12-13",
-      "endDate": "2026-12-13",
-      "start": "12:00",
-      "end": "16:00",
-      "location": "Plymouth, CA",
-      "description": "Join us at&nbsp; Scott Harvey Wines &nbsp;for a festive afternoon of holiday shopping, delicious wine, live jazz, and gourmet food! Get into the holiday spirit while browsing a wonderful selection of local vendors offering clothing, jewelry, gifts, holiday cookies, sourdough bread, handmade dog treats, and more! Enjoy&nbsp; live",
-      "url": "https://amadorwine.com/event/scott-harvey-holiday-mart/"
-    },
     {
       "id": "bddfdbc31d46443bf1",
       "title": "Tapas Tuesday at Krissie Vineyards",

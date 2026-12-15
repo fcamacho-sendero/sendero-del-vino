@@ -1,48 +1,6 @@
 {
-  "updatedAt": "2026-12-13T20:46:46.765281-08:00",
+  "updatedAt": "2026-12-15T03:06:44.197679-08:00",
   "events": [
-    {
-      "id": "5ee225c9b542cf567f",
-      "title": "Holiday Cookie & Recipe Exchange at Christopher Cellars",
-      "venue": "Christopher Cellars",
-      "region": "elk-grove",
-      "category": "other",
-      "date": "2026-12-13",
-      "endDate": "2026-12-13",
-      "start": "13:00",
-      "end": "15:00",
-      "location": "Elk Grove, CA",
-      "description": "Free to Participate | Advance Registration Required for Cookie Exchange ParticipantsSome of the best holiday traditions begin in the kitchen. A grandmother's",
-      "url": "https://www.exploreelkgrove.com/events/holiday-cookie-recipe-exchange-at-christopher-cellars/"
-    },
-    {
-      "id": "5f0719a80003e1ba3d",
-      "title": "Holiday Market Sip & Shop at South Slope Wines",
-      "venue": "South Slope Wines & Bistro",
-      "region": "elk-grove",
-      "category": "other",
-      "date": "2026-12-13",
-      "endDate": "2026-12-13",
-      "start": "12:00",
-      "end": "17:00",
-      "location": "Elk Grove, CA",
-      "description": "Sip award-winning local wine, browse a curated artisan market, and enjoy live music at South Slope Wines with family and pups.Holiday Sipping & Shopping is",
-      "url": "https://www.exploreelkgrove.com/events/holiday-market-sip-shop-at-south-slope-wines/"
-    },
-    {
-      "id": "329b49aa053af34e80",
-      "title": "Santa Photos at McConnell Estates Winery",
-      "venue": "McConnell Estates",
-      "region": "elk-grove",
-      "category": "other",
-      "date": "2026-12-13",
-      "endDate": "2026-12-13",
-      "start": "12:00",
-      "end": "15:00",
-      "location": "Elk Grove, CA",
-      "description": "Santa photos for the whole family at McConnell Estates Winery",
-      "url": "https://www.exploreelkgrove.com/events/santa-photos-at-mcconnell-estates-winery/"
-    },
     {
       "id": "7f55fdec1b8baff3a5",
       "title": "Christopher Cellars Winemaker's Dinner at Americana House",
@@ -84,6 +42,20 @@
       "location": "Elk Grove, CA",
       "description": "We're bringing Friday Night Live Music with mulled wine warming on the bar, live acoustic music filling the cellar, and the character of our historic barn",
       "url": "https://www.exploreelkgrove.com/events/friday-night-with-shane-q-at-christopher-cellars/"
+    },
+    {
+      "id": "da25311bd79d79b3fc",
+      "title": "Holiday Singo Night at McConnell Estates Winery",
+      "venue": "McConnell Estates",
+      "region": "elk-grove",
+      "category": "other",
+      "date": "2026-12-19",
+      "endDate": "2026-12-19",
+      "start": "17:00",
+      "end": "20:00",
+      "location": "Elk Grove, CA",
+      "description": "Celebrate the holidays with us at our Holiday Singo Night on Saturday, December 19th from 5pm-8pm",
+      "url": "https://www.exploreelkgrove.com/events/holiday-singo-night-at-mcconnell-estates-winery/"
     }
   ],
   "sources": [
