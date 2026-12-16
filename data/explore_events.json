@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T03:06:44.197679-08:00",
+  "updatedAt": "2026-12-15T22:52:35.785792-08:00",
   "events": [
     {
       "id": "7f55fdec1b8baff3a5",
@@ -42,20 +42,6 @@
       "location": "Elk Grove, CA",
       "description": "We're bringing Friday Night Live Music with mulled wine warming on the bar, live acoustic music filling the cellar, and the character of our historic barn",
       "url": "https://www.exploreelkgrove.com/events/friday-night-with-shane-q-at-christopher-cellars/"
-    },
-    {
-      "id": "da25311bd79d79b3fc",
-      "title": "Holiday Singo Night at McConnell Estates Winery",
-      "venue": "McConnell Estates",
-      "region": "elk-grove",
-      "category": "other",
-      "date": "2026-12-19",
-      "endDate": "2026-12-19",
-      "start": "17:00",
-      "end": "20:00",
-      "location": "Elk Grove, CA",
-      "description": "Celebrate the holidays with us at our Holiday Singo Night on Saturday, December 19th from 5pm-8pm",
-      "url": "https://www.exploreelkgrove.com/events/holiday-singo-night-at-mcconnell-estates-winery/"
     }
   ],
   "sources": [
