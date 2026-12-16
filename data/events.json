@@ -1,20 +1,6 @@
 {
-  "updatedAt": "2026-12-16T06:52:28.631152+00:00",
+  "updatedAt": "2026-12-16T21:59:31.790165+00:00",
   "events": [
-    {
-      "id": "bddfdbc31d46443bf1",
-      "title": "Tapas Tuesday at Krissie Vineyards",
-      "venue": "Krissie Vineyards",
-      "region": "amador",
-      "category": "other",
-      "date": "2026-12-15",
-      "endDate": "2026-12-15",
-      "start": "15:00",
-      "end": "19:00",
-      "location": "Plymouth",
-      "description": "Sip. Snack. Repeat. Join us every Tuesday from 3 to 7 PM for wines by the glass or bottle, paired with delicious small bites. Grab a friend, pull up a seat and make Tuesday the best day of the week.",
-      "url": "https://amadorwine.com/event/tapas-tuesday-at-krissie-vineyards-6/"
-    },
     {
       "id": "8f9a22b87dc64aa4e9",
       "title": "Rombauer Vineyards Wine Wednesday &#8211; Wreath Making",
