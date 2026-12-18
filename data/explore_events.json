@@ -1,34 +1,6 @@
 {
-  "updatedAt": "2026-12-17T10:47:37.606253-08:00",
+  "updatedAt": "2026-12-18T10:34:11.792172-08:00",
   "events": [
-    {
-      "id": "7f55fdec1b8baff3a5",
-      "title": "Christopher Cellars Winemaker's Dinner at Americana House",
-      "venue": "Christopher Cellars",
-      "region": "elk-grove",
-      "category": "other",
-      "date": "2026-12-17",
-      "endDate": "2026-12-17",
-      "start": "18:00",
-      "end": "21:00",
-      "location": "Elk Grove, CA",
-      "description": "Americana House | Appellation Lodi – Wine & Roses Resort & Spa5 Course Dinner + Wine Pairing Experience | $130.00 per person + taxes & feesMake",
-      "url": "https://www.exploreelkgrove.com/events/christopher-cellars-winemakers-dinner-at-americana-house/"
-    },
-    {
-      "id": "0b0424f184a45b5ede",
-      "title": "Deadly Holiday Gala at Christopher Cellars",
-      "venue": "Christopher Cellars",
-      "region": "elk-grove",
-      "category": "other",
-      "date": "2026-12-17",
-      "endDate": "2026-12-17",
-      "start": "18:00",
-      "end": "21:00",
-      "location": "Elk Grove, CA",
-      "description": "A HOLIDAY MURDER MYSTERYAn elegant evening. A glamorous fundraiser. A murder no one saw coming.The holiday season is in full swing, and you're invited to one",
-      "url": "https://www.exploreelkgrove.com/events/deadly-holiday-gala-at-christopher-cellars/"
-    },
     {
       "id": "af70888510ec511ba3",
       "title": "Friday Night with Shane Q at Christopher Cellars",
