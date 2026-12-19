@@ -1,20 +1,6 @@
 {
-  "updatedAt": "2026-12-18T10:34:11.792172-08:00",
+  "updatedAt": "2026-12-19T10:00:21.663993-08:00",
   "events": [
-    {
-      "id": "af70888510ec511ba3",
-      "title": "Friday Night with Shane Q at Christopher Cellars",
-      "venue": "Christopher Cellars",
-      "region": "elk-grove",
-      "category": "other",
-      "date": "2026-12-18",
-      "endDate": "2026-12-18",
-      "start": "16:00",
-      "end": "20:00",
-      "location": "Elk Grove, CA",
-      "description": "We're bringing Friday Night Live Music with mulled wine warming on the bar, live acoustic music filling the cellar, and the character of our historic barn",
-      "url": "https://www.exploreelkgrove.com/events/friday-night-with-shane-q-at-christopher-cellars/"
-    },
     {
       "id": "da25311bd79d79b3fc",
       "title": "Holiday Singo Night at McConnell Estates Winery",
@@ -56,6 +42,20 @@
       "location": "Elk Grove, CA",
       "description": "Stories worth sharing. Wines worth discovering.",
       "url": "https://www.exploreelkgrove.com/events/sips-sentiments-at-ever-after-wine/"
+    },
+    {
+      "id": "7fd19d17b0c5d916e4",
+      "title": "I Heart R&B: The Holiday Afterparty at Ever After Wine",
+      "venue": "Ever After Wine",
+      "region": "elk-grove",
+      "category": "other",
+      "date": "2026-12-26",
+      "endDate": "2026-12-26",
+      "start": "18:00",
+      "end": "22:00",
+      "location": "Elk Grove, CA",
+      "description": "The gifts are unwrapped. The wine is poured. Reconnect with friends and family over your favorite 90s-00s R&B sounds with DJ TuneG.",
+      "url": "https://www.exploreelkgrove.com/events/i-heart-r-b-the-holiday-afterparty-at-ever-after-wine/"
     }
   ],
   "sources": [

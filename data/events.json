@@ -1,20 +1,6 @@
 {
-  "updatedAt": "2026-12-18T18:34:03.989400+00:00",
+  "updatedAt": "2026-12-19T18:00:14.364072+00:00",
   "events": [
-    {
-      "id": "eeaa1922c41ff79135",
-      "title": "Live Music Friday at Rombauer Vineyards",
-      "venue": "Rombauer Vineyards",
-      "region": "amador",
-      "category": "music",
-      "date": "2026-12-18",
-      "endDate": "2026-12-18",
-      "start": "11:00",
-      "end": "16:00",
-      "location": "Plymouth, CA",
-      "description": "Close out the year with the Jason Weeks Duo, bringing festive cheer to the vineyard! Enjoy tunes from this delightful duo and delicious bites from our featured food truck as you sip on your favorite Rombauer wines. Browse unique local vendors and celebrate the holiday season with us!",
-      "url": "https://amadorwine.com/event/live-music-friday-at-rombauer-vineyards-10/"
-    },
     {
       "id": "c49e769ea0727b7bf9",
       "title": "Christmas Cookies and Barbera",
