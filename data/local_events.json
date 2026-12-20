@@ -1,20 +1,6 @@
 {
-  "updatedAt": "2026-12-19T10:00:15.089878-08:00",
+  "updatedAt": "2026-12-20T10:06:45.422285-08:00",
   "events": [
-    {
-      "id": "fcd33d595fa7ddeea5",
-      "title": "Weekends At Christopher Cellars",
-      "venue": "Christopher Cellars",
-      "region": "elk-grove",
-      "category": "other",
-      "date": "2026-12-19",
-      "endDate": "2026-12-19",
-      "start": "12:00",
-      "end": "17:00",
-      "location": "Elk Grove, CA",
-      "description": "Join us Saturday from 12–5 PM for wine tasting, wines by the glass, and bottles to share. Pack a picnic, bring your friends and family, and spend a leisurely afternoon enjoying good wine and great company. We look forward to seeing you at the tasting room!",
-      "url": "https://www.christophercellars.com/upcoming-events/weekends-at-christopher-cellars-1"
-    },
     {
       "id": "0cdd69496d17d752a9",
       "title": "R&B Night",
