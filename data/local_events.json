@@ -1,20 +1,6 @@
 {
-  "updatedAt": "2026-12-24T11:44:45.707584-08:00",
+  "updatedAt": "2026-12-25T11:30:58.621588-08:00",
   "events": [
-    {
-      "id": "4329cd72950caed74e",
-      "title": "Closed For The Holidays",
-      "venue": "Christopher Cellars",
-      "region": "elk-grove",
-      "category": "other",
-      "date": "2026-12-24",
-      "endDate": "2026-12-25",
-      "start": "16:00",
-      "end": "20:00",
-      "location": "Elk Grove, CA",
-      "description": "Our tasting room will be closed for the holidays as we take some time to celebrate with our family and friends. From all of us at Christopher Cellars, we wish you and your loved ones a wonderful holiday season and look forward to welcoming you back soon.",
-      "url": "https://www.christophercellars.com/upcoming-events/knth9r0t9uck32pcjvzgehm3oe2kx4"
-    },
     {
       "id": "c07820e87af564d07d",
       "title": "Live Music with Jon Spivack",
