@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T10:40:57.792816-08:00",
+  "updatedAt": "2026-12-28T15:36:53.343357-08:00",
   "events": [
     {
       "id": "d92004a7ee71162566",
@@ -14,6 +14,20 @@
       "location": "Elk Grove, CA",
       "description": "To all that was, and all we're becoming. Our annual year-end gathering celebrating the lessons, memories and possibilities we carry into a new year.",
       "url": "https://www.exploreelkgrove.com/events/one-last-toast-at-ever-after-wine/"
+    },
+    {
+      "id": "ca7be89ab6cb96bfcc",
+      "title": "Sparkling Flight at McConnell Estates Winery",
+      "venue": "McConnell Estates",
+      "region": "elk-grove",
+      "category": "other",
+      "date": "2027-01-02",
+      "endDate": "2027-01-03",
+      "start": "11:00",
+      "end": "17:00",
+      "location": "Elk Grove, CA",
+      "description": "Cheers to 2027! Kick off the new year with our special New Year’s Sparkling Flight, available exclusively in the Tasting Room on Saturday, January 2nd and",
+      "url": "https://www.exploreelkgrove.com/events/sparkling-flight-at-mcconnell-estates-winery/"
     }
   ],
   "sources": [

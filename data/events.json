@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T18:40:53.204562+00:00",
+  "updatedAt": "2026-12-28T23:36:47.050408+00:00",
   "events": [
     {
       "id": "c5e84e8507baec3ef0",
@@ -14,6 +14,20 @@
       "location": "Plymouth",
       "description": "Sip. Snack. Repeat. Join us every Tuesday from 3 to 7 PM for wines by the glass or bottle, paired with delicious small bites. Grab a friend, pull up a seat and make Tuesday the best day of the week.",
       "url": "https://amadorwine.com/event/tapas-tuesday-at-krissie-vineyards/"
+    },
+    {
+      "id": "6298b7edb16aa41a03",
+      "title": "First Weekends at Fraser Family Vineyards",
+      "venue": "Fraser Family Vineyards",
+      "region": "amador",
+      "category": "other",
+      "date": "2027-01-02",
+      "endDate": "2027-01-03",
+      "start": "11:00",
+      "end": "16:00",
+      "location": "Plymouth, CA",
+      "description": "Ring in Jolly January at Fraser Family Vineyards! Join us for warm soup paired with our delicious wines.",
+      "url": "https://amadorwine.com/event/first-weekends-at-fraser-family-vineyards-2/"
     },
     {
       "id": "50f5092c93672f2e67",
@@ -44,6 +58,34 @@
       "url": "https://amadorwine.com/event/pizza-festa-with-the-kells/"
     },
     {
+      "id": "4b2e5161b6331eb645",
+      "title": "La Mesa &#8220;Big Brain&#8221; Trivia Night in Sutter Creek",
+      "venue": "La Mesa Sutter Creek",
+      "region": "amador",
+      "category": "food",
+      "date": "2027-01-08",
+      "endDate": "2027-01-08",
+      "start": "17:00",
+      "end": "19:30",
+      "location": "Sutter Creek, CA",
+      "description": "OPEN TO ALL. Our next instalment of the wildly successful Trivia Night! is open to trivia novices and experts alike. Please arrive by 5:00 p.m. so we can assemble teams. No reservations. Guests are welcome to bring their own food. Laughs and cheering abound! Fun prizes! A fine way to spend a Friday evening.",
+      "url": "https://amadorwine.com/event/la-mesa-big-brain-trivia-night-in-sutter-creek-2/"
+    },
+    {
+      "id": "960ae3af1fe983f253",
+      "title": "2nd Sunday Brunch at Krissie Vineyards",
+      "venue": "Krissie Vineyards",
+      "region": "amador",
+      "category": "food",
+      "date": "2027-01-10",
+      "endDate": "2027-01-10",
+      "start": "11:00",
+      "end": "14:00",
+      "location": "Plymouth",
+      "description": "Slow down your Sunday and join us among the vines!&nbsp; Every 2nd Sunday of the month, from 11 AM to 2 PM, Krissie Vineyards serves up a relaxed brunch made for lingering.&nbsp; Sip a glass of our estate wines, enjoy a fresh seasonal menu, and soak in the views with friends and family. Bring your appetite, your favorite people,",
+      "url": "https://amadorwine.com/event/2nd-sunday-brunch-at-krissie-vineyards-2/"
+    },
+    {
       "id": "e3732fb6042f3ec37d",
       "title": "Tapas Tuesday at Krissie Vineyards",
       "venue": "Krissie Vineyards",
@@ -56,6 +98,20 @@
       "location": "Plymouth",
       "description": "Sip. Snack. Repeat. Join us every Tuesday from 3 to 7 PM for wines by the glass or bottle, paired with delicious small bites. Grab a friend, pull up a seat and make Tuesday the best day of the week.",
       "url": "https://amadorwine.com/event/tapas-tuesday-at-krissie-vineyards-8/"
+    },
+    {
+      "id": "57ab687b4189977379",
+      "title": "Old Vine Zinfandel Vertical Tasting",
+      "venue": "Iron Hub Winery &#038; Distillery",
+      "region": "amador",
+      "category": "other",
+      "date": "2027-01-17",
+      "endDate": "2027-01-17",
+      "start": "12:30",
+      "end": "13:30",
+      "location": "Plymouth, CA",
+      "description": "Join Iron Hub&#8217;s winemaker Spencer Jones for an exclusive vertical tasting of four vintages of Old Vine Zinfandel. Discover how this elegant varietal thrives in Amador County and explore how subtle differences in weather, farming, and winemaking shape each vintage’s unique profile. Guests will taste the 2019–2022 Old Vine Z",
+      "url": "https://amadorwine.com/event/old-vine-zinfandel-vertical-tasting/"
     },
     {
       "id": "836c58aa88144e85b9",
@@ -72,6 +128,76 @@
       "url": "https://amadorwine.com/event/tapas-tuesday-at-krissie-vineyards-9/"
     },
     {
+      "id": "0d4acb30b0b53146be",
+      "title": "Locals’ Happy Hour in Sutter Creek",
+      "venue": "Scott Harvey Wines-Sutter Creek Tasting Room",
+      "region": "amador",
+      "category": "other",
+      "date": "2027-01-21",
+      "endDate": "2027-01-21",
+      "start": "16:00",
+      "end": "18:00",
+      "location": "Sutter Creek, CA",
+      "description": "Join us for&nbsp; Locals’ Happy Hour at the Scott Harvey Wines Tasting Room in downtown Sutter Creek!&nbsp; Gather with friends, neighbors, and fellow wine lovers for a relaxed evening of great wine, conversation, and community. Enjoy good company, and the laid back atmosphere that makes Sutter Creek such a special place to gath",
+      "url": "https://amadorwine.com/event/locals-happy-hour-in-sutter-creek/"
+    },
+    {
+      "id": "00d7d5ce35e93df4e2",
+      "title": "Thursday @ the Bar",
+      "venue": "Scott Harvey Wines-Sutter Creek Tasting Room",
+      "region": "amador",
+      "category": "food",
+      "date": "2027-01-21",
+      "endDate": "2027-01-21",
+      "start": "18:00",
+      "end": "20:00",
+      "location": "Sutter Creek, CA",
+      "description": "Enjoy a cozy evening at our Plymouth Tasting Room bar with a three-course dinner by Amador Fork + Cork, wine pairings, and talks with Scott Harvey. There are only 16 seats at the bar, so grab your ticket before they’re gone!",
+      "url": "https://amadorwine.com/event/thursday-the-bar/"
+    },
+    {
+      "id": "4c170ee2b2a9f04767",
+      "title": "Bingo Night in Sutter Creek",
+      "venue": "La Mesa Sutter Creek",
+      "region": "amador",
+      "category": "other",
+      "date": "2027-01-22",
+      "endDate": "2027-01-22",
+      "start": "17:00",
+      "end": "19:30",
+      "location": "Sutter Creek, CA",
+      "description": "All participating wine tasting rooms in Sutter Creek will be open late. Join us at La Mesa for an evening of bingo. Terrey will be hosting and calling the numbers. &nbsp;All ages welcome. A fine way to spend a Friday evening. The fun starts at 5:00 p.m. No reservations, just drop in.",
+      "url": "https://amadorwine.com/event/bingo-night-in-sutter-creek/"
+    },
+    {
+      "id": "e5ac3cff6315bfd147",
+      "title": "SIP &#038; CRAFT Appliqué Workshop",
+      "venue": "La Mesa Sutter Creek",
+      "region": "amador",
+      "category": "other",
+      "date": "2027-01-23",
+      "endDate": "2027-01-23",
+      "start": "11:00",
+      "end": "14:00",
+      "location": "Sutter Creek, CA",
+      "description": "Join crafting professional Marissa Made at the La Mesa Sutter Creek wine tasting room for an enjoyable hands-on workshop. You&#8217;ll turn an ordinary sweatshirt into a beautiful, one-of-a-kind keepsake. No crafting experience necessary! $65 ticket includes sized sweatshirt, all fabric supplies and a first glass of wine (21+).",
+      "url": "https://amadorwine.com/event/sip-craft-applique-workshop/"
+    },
+    {
+      "id": "ff0bb6d7dd725cb34a",
+      "title": "Wine Glass Painting",
+      "venue": "Iron Hub Winery &#038; Distillery",
+      "region": "amador",
+      "category": "other",
+      "date": "2027-01-24",
+      "endDate": "2027-01-24",
+      "start": "12:00",
+      "end": "13:30",
+      "location": "Plymouth, CA",
+      "description": "Bring a little color to your winter at Iron Hub! Gather your friends and join us for a creative afternoon of wine glass painting. A professional artist will guide you as you paint 2 glasses and enjoy good company. The event fee covers all materials and a glass of wine to enjoy as you paint.",
+      "url": "https://amadorwine.com/event/wine-glass-painting/"
+    },
+    {
       "id": "3d7b950d533281b26f",
       "title": "Tapas Tuesday at Krissie Vineyards",
       "venue": "Krissie Vineyards",
@@ -84,6 +210,20 @@
       "location": "Plymouth",
       "description": "Sip. Snack. Repeat. Join us every Tuesday from 3 to 7 PM for wines by the glass or bottle, paired with delicious small bites. Grab a friend, pull up a seat and make Tuesday the best day of the week.",
       "url": "https://amadorwine.com/event/tapas-tuesday-at-krissie-vineyards-10/"
+    },
+    {
+      "id": "e8e1251b322288551a",
+      "title": "Winemaker for a Day",
+      "venue": "La Mesa Vineyards",
+      "region": "amador",
+      "category": "other",
+      "date": "2027-01-30",
+      "endDate": "2027-01-30",
+      "start": "13:00",
+      "end": "15:30",
+      "location": "Plymouth, CA",
+      "description": "OPEN TO CLUB MEMBERS AND GUESTS. Join owner-winemaker Côme for a fun wine blending session. Try your hand at blending our red wines together to for an all-new recipe for our &#8220;secret&#8221; next Cabernet blend for release later this year. Roll up your sleeves and formulate a mix for your own perfect bottle! &nbsp;Take your ",
+      "url": "https://amadorwine.com/event/winemaker-for-a-day/"
     },
     {
       "id": "8ab2d7ef1792a5e8ee",
@@ -126,6 +266,34 @@
       "location": "Plymouth",
       "description": "Slow down your Sunday and join us among the vines!&nbsp; Every 2nd Sunday of the month, from 11 AM to 2 PM, Krissie Vineyards serves up a relaxed brunch made for lingering.&nbsp; Sip a glass of our estate wines, enjoy a fresh seasonal menu, and soak in the views with friends and family. Bring your appetite, your favorite people,",
       "url": "https://amadorwine.com/event/2nd-sunday-brunch-at-krissie-vineyards/"
+    },
+    {
+      "id": "07b9173252d95547e4",
+      "title": "Wine Lovers Day &#038; Sweet Bites",
+      "venue": "Iron Hub Winery &#038; Distillery",
+      "region": "amador",
+      "category": "other",
+      "date": "2027-02-14",
+      "endDate": "2027-02-14",
+      "start": "11:00",
+      "end": "17:00",
+      "location": "Plymouth, CA",
+      "description": "Celebrate Valentine’s Day at Iron Hub with your favorite wines and sweet bites! Bring your sweetheart or gather your wine-loving friends for a relaxing day of delicious sips, tasty treats, and beautiful Sierra views.",
+      "url": "https://amadorwine.com/event/wine-lovers-day-sweet-bites/"
+    },
+    {
+      "id": "1441ca28c88bd46f7e",
+      "title": "Iron Hub Winery- Barbera Vertical Tasting",
+      "venue": "Iron Hub Winery &#038; Distillery",
+      "region": "amador",
+      "category": "other",
+      "date": "2027-02-21",
+      "endDate": "2027-02-21",
+      "start": "12:30",
+      "end": "13:30",
+      "location": "Plymouth, CA",
+      "description": "Join winemaker Spencer Jones for an exclusive vertical tasting of four vintages of Barbera! Uncover the excitement&nbsp;between different vintages and how weather, farming and winemaking influence each year. These library Barbera wines are all estate grown and will be available for purchase.",
+      "url": "https://amadorwine.com/event/iron-hub-winery-barbera-vertical-tasting/"
     },
     {
       "id": "4e0d9f7c54f69c2371",
