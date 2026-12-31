@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T23:46:37.104239+00:00",
+  "updatedAt": "2026-12-31T20:46:03.013360+00:00",
   "events": [
     {
       "id": "6298b7edb16aa41a03",
@@ -84,6 +84,20 @@
       "location": "Plymouth",
       "description": "Sip. Snack. Repeat. Join us every Tuesday from 3 to 7 PM for wines by the glass or bottle, paired with delicious small bites. Grab a friend, pull up a seat and make Tuesday the best day of the week.",
       "url": "https://amadorwine.com/event/tapas-tuesday-at-krissie-vineyards-8/"
+    },
+    {
+      "id": "e66e81a8bfbb461c88",
+      "title": "Annual Farmhouse Red Long Family Chili Cook-off!",
+      "venue": "Amador Cellars",
+      "region": "amador",
+      "category": "other",
+      "date": "2027-01-16",
+      "endDate": "2027-01-16",
+      "start": "11:00",
+      "end": "15:00",
+      "location": "Plymouth, CA",
+      "description": "Vote for which Long Family members&#8217; chili recipe pairs best with our hearty Farmhouse Red Blend. Who will win the coveted GOLDEN LADLE and bragging rights for 2027? Slade &amp; Elky, Those Windburn Brothers! will be providing the honky-tonk tunes to enjoy while chili tasting.",
+      "url": "https://amadorwine.com/event/annual-farmhouse-red-long-family-chili-cook-off/"
     },
     {
       "id": "57ab687b4189977379",
@@ -238,6 +252,20 @@
       "location": "Plymouth",
       "description": "Sip. Snack. Repeat.&nbsp; Join us every Tuesday from 3 to 7 PM for wines by the glass or bottle, paired with delicious small bites.&nbsp; Grab a friend, pull up a seat and make Tuesday, the best day of the week.",
       "url": "https://amadorwine.com/event/tapas-tuesday-at-krissie-vineyards-12/"
+    },
+    {
+      "id": "01d4cae2114f747619",
+      "title": "Valentine&#8217;s Day Wine and Cheese Pairing",
+      "venue": "Amador Cellars",
+      "region": "amador",
+      "category": "other",
+      "date": "2027-02-13",
+      "endDate": "2027-02-13",
+      "start": "10:30",
+      "end": "15:30",
+      "location": "Plymouth, CA",
+      "description": "Delicious and savory cheeses to pair with Cupid&#8217;s favorite Amador Cellars wines. Complimentary for Club Members. $20 for non-members.",
+      "url": "https://amadorwine.com/event/valentines-day-wine-and-cheese-pairing/"
     },
     {
       "id": "1640abc9483aed199e",

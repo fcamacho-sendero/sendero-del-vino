@@ -1,6 +1,20 @@
 {
-  "updatedAt": "2026-12-30T15:46:37.530765-08:00",
+  "updatedAt": "2026-12-31T12:46:03.406711-08:00",
   "events": [
+    {
+      "id": "1a1365c9135406cf1e",
+      "title": "R&B Night",
+      "venue": "Christopher Cellars",
+      "region": "elk-grove",
+      "category": "other",
+      "date": "2027-01-06",
+      "endDate": "2027-01-06",
+      "start": "16:00",
+      "end": "20:00",
+      "location": "Elk Grove, CA",
+      "description": "Every Wednesday | 4–8 PM DJ Torrey Tee | 5:30–7:30 PM Make Wednesday nights a little more interesting at Christopher Cellars with R&B Night featuring our resident DJ, Torrey Tee. Join us inside the cellar for an evening of R&B, Hip-Hop, Bay Area classics, and throwbacks, paired with small-lot Christopher Cellars wines and great local food.",
+      "url": "https://www.christophercellars.com/upcoming-events/rb-night-1-j2t4l-rrcgw-9dblc-xslgj-hw2z9-2s55f-wna83"
+    },
     {
       "id": "c07820e87af564d07d",
       "title": "Live Music with Jon Spivack",
