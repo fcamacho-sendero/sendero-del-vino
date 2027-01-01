@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T20:46:03.013360+00:00",
+  "updatedAt": "2027-01-01T21:07:12.960476+00:00",
   "events": [
     {
       "id": "6298b7edb16aa41a03",
@@ -322,6 +322,20 @@
       "location": "Amador County, CA",
       "description": "Wineries in Amador Wine Country Saturday, March 20th and Sunday, March 21st, 2027 11 AM to 3:30 PM Have you ever dreamed about becoming a winemaker? Perfect for wine enthusiasts and novice alike, &nbsp;Behind the Cellar Door is a weekend filled with world-class Amador wine, delectable small bites, barrel samples, hard-to-find vi",
       "url": "https://amadorwine.com/event/behind-the-cellar-door-3/"
+    },
+    {
+      "id": "95492d7f232a555666",
+      "title": "Barbera Festival &#8211; An Italian Wine and Culinary Experience",
+      "venue": "Amador County Fairgrounds &#038; Event Center",
+      "region": "amador",
+      "category": "festival",
+      "date": "2027-05-01",
+      "endDate": "2027-05-01",
+      "start": "11:00",
+      "end": "16:00",
+      "location": "Plymouth, CA",
+      "description": "Saturday, May 1, 2027 · Amador County Fairgrounds · Plymouth, California VIP ACCESS: 11:00 AM – 4:00 PM • GENERAL ADMISSION: 12:00 PM – 4:00 PM Grand Tasting featuring Barbera, other Italian varietals, and Italian-inspired bites Italian Culinary Trail with prosciutto carving, Italian appetizers, artisan cheese, chocolate &amp; l",
+      "url": "https://amadorwine.com/event/barbera-festival-2026/"
     }
   ],
   "sources": [
